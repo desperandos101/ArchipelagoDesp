@@ -34,6 +34,7 @@ rule_flags = [
     "Quarter Fruit",
     "Depth",
     "Depth Achievement",
+    "Component",
 ]
 
 store_location_name = {
@@ -53,6 +54,7 @@ list_flags = {
     "Final Boss",
     "Health",
     "Quarter Fruit",
+    "Component"
 }
 
 tuple_list_flags = {

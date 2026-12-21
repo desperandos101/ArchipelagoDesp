@@ -162,6 +162,19 @@ class FishingAchievements(Toggle):
 
     display_name = "Fishing Quest Achievements"
 
+class Components(OptionSet):
+    """
+    Adds crafting components for the selected items as checks.
+    Valid options are Zenith.
+    Will not include components that appear after the designated goal.
+    """
+    display_name = "Crafting Components"
+    valid_keys = {
+        "Zenith",
+        #"Cellphone",
+    }
+    
+
 
 class FillExtraChecksWith(Choice):
     """
@@ -239,6 +252,7 @@ ter_option_groups = [
         CraftingAchievements,
         GrindyAchievements,
         FishingAchievements,
+        Components
     ]),
     OptionGroup("Items", [
         FillExtraChecksWith,
@@ -266,6 +280,7 @@ class TerrariaOptions(PerGameCommonOptions):
     crafting_achievements: CraftingAchievements
     grindy_achievements: GrindyAchievements
     fishing_achievements: FishingAchievements
+    components: Components
     fill_extra_checks_with: FillExtraChecksWith
     fishing_skips: FishingSkips
     shimmer_skips: ShimmerSkips
